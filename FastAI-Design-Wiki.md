@@ -1,0 +1,1 @@
+Welcome to the FastAI.jl Design Wiki! This document outlines the team's thought process and decisions as part of the design of FastAI.jl.
