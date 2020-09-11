@@ -36,4 +36,4 @@ TBD.
 
 ----
 
-For gathering requirements on how callbacks are being used, here is a survey of their usage in fastai: [Callbacks and State in fastai](https://github.com/FluxML/FastAI.jl/wiki/Callbacks-and-State-in-fastai.md). Based on this it is possible to create a list of possible conflicts and see where conflicts actually happen.
+For gathering requirements on how callbacks are being used, here is a survey of their usage in fastai: [Callbacks and State in fastai](https://github.com/FluxML/FastAI.jl/wiki/Callbacks-and-State-in-fastai). Based on this it is possible to create a list of possible conflicts and see where conflicts actually happen.
