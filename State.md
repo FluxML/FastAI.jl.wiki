@@ -1,4 +1,4 @@
-A central component of FastAI.jl is the training loop. This routine accepts some initial state (e.g. a `Learner`) and maintains this state throughout the training process. A [callback](https://github.com/FluxML/FastAI.jl/wiki/Callbacks.md) system allows a user or developer extending FastAI.jl to insert their own code into the training loop.
+A central component of FastAI.jl is the training loop. This routine accepts some initial state (e.g. a `Learner`) and maintains this state throughout the training process. A [callback](https://github.com/FluxML/FastAI.jl/wiki/Callbacks) system allows a user or developer extending FastAI.jl to insert their own code into the training loop.
 
 The bulk of this section is concerned with what constitutes state, how it is modified, when it is modified, and by whom it is modified.
 
