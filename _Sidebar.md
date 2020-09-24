@@ -2,3 +2,5 @@
 - [State](https://github.com/FluxML/FastAI.jl/wiki/State)
 - [Callbacks](https://github.com/FluxML/FastAI.jl/wiki/Callbacks)
     - [Callbacks and State in fastai](https://github.com/FluxML/FastAI.jl/wiki/Callbacks-and-State-in-fastai)
+- [Interfaces]
+    - [Proposed Learner Design](https://github.com/FluxML/FastAI.jl/wiki/Proposed-Learner-Design)
