@@ -33,3 +33,8 @@ A Learner is a utility for training ML models.  It combines model, training and 
 * Stage: logic that transforms one state into another.  For example, calculating the gradient of loss is a Stage, and updating the model is a different Stage.  Stages represent different parts of the training process, therefore the interface to each Stage is different.  Stages may also invoke other Stages.  For example the Epoch stage invokes Batch stages, which invoke Gradient and Update stages.
 * Callback: logic that monitors state, and may also transforms one state into another.  Callbacks are registered to precede or follow Stages.  Callbacks may not invoke other Callbacks.
 
+## Open Questions
+* Should Stages be synchronous?  Should multiple stages be allowed to run in parallel
+* Should Callbacks be synchronous?  Should multiple callbacks be allowed to run in parallel
+* How to represent State
+* How to implement access/modify control of State?
