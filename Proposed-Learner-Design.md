@@ -1,6 +1,6 @@
 # Proposal for a Learner Design
 
-A Learner is a utility for training ML models.  It combines model, training and validation data, and logic controlling training.  Learners are composed of a sequence of Stages.  Each Stage is preceded and followed by optional Callbacks.  There is one of each Stage, but possibly many Callbacks.  Stages may invoke sub Stages, but Callbacks can not invoke other Callbacks.  Both Stages and Callbacks may monitor and modify the State of the Learner.
+A Learner is a utility for training ML models.  It combines model, training and validation data, and logic controlling training.  The training logic is contained in Stages and Callbacks.  Learners are composed of a sequence of Stages.  Each Stage is preceded and followed by optional Callbacks.  There is one of each Stage, but possibly many Callbacks.  Stages may invoke sub Stages, but Callbacks can not invoke other Callbacks.  Both Stages and Callbacks may monitor and modify the State of the Learner.
 
 ## Example Learner
 
