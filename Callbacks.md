@@ -1,3 +1,5 @@
+**Note: This wiki has now been moved to [https://github.com/FluxML/ML-Coordination-Tracker/wiki][1]**
+
 Callbacks are the main abstraction powering the training loop, so it is important to get them right.
 
 # Conflicts with callbacks
@@ -34,6 +36,9 @@ Here are some possible approaches to mitigate, prevent and find problems:
 
 TBD.
 
-----
+---- 
 
-For gathering requirements on how callbacks are being used, here is a survey of their usage in fastai: [Callbacks and State in fastai](https://github.com/FluxML/FastAI.jl/wiki/Callbacks-and-State-in-fastai). Based on this it is possible to create a list of possible conflicts and see where conflicts actually happen.
+For gathering requirements on how callbacks are being used, here is a survey of their usage in fastai: [Callbacks and State in fastai][2]. Based on this it is possible to create a list of possible conflicts and see where conflicts actually happen.
+
+[1]:	https://github.com/FluxML/ML-Coordination-Tracker/wiki
+[2]:	https://github.com/FluxML/FastAI.jl/wiki/Callbacks-and-State-in-fastai

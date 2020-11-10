@@ -1,3 +1,5 @@
+**Note: This wiki has now been moved to [https://github.com/FluxML/ML-Coordination-Tracker/wiki][1]**
+
 # Proposal for a Learner Design
 
 A Learner is a utility for training ML models.  It combines model, training and validation data, and logic controlling training.  The training logic is contained in Stages and Callbacks.  Learners are composed of a sequence of Stages.  Each Stage is preceded and followed by optional Callbacks.  There is one of each Stage, but possibly many Callbacks.  Stages may invoke sub Stages, but Callbacks can not invoke other Callbacks.  Both Stages and Callbacks may monitor and modify the State of the Learner.
@@ -6,17 +8,17 @@ A Learner is a utility for training ML models.  It combines model, training and 
 
 * Learner
   * Epoch Stage
-    * Fit Stage
-      * Before Batch Callback
-      * Fit Batch Stage
-        * Fit Gradient/Loss Stage
-          * After Gradient Loss Callback 1
-          * After Gradient Loss Callback 2
-        * Fit Update Model Stage
-    * Validate Stage
-      * Validate Batch Stage
-        * Validate Loss Stage
-      * After Validate Callback
+	* Fit Stage
+	  * Before Batch Callback
+	  * Fit Batch Stage
+		* Fit Gradient/Loss Stage
+		  * After Gradient Loss Callback 1
+		  * After Gradient Loss Callback 2
+		* Fit Update Model Stage
+	* Validate Stage
+	  * Validate Batch Stage
+		* Validate Loss Stage
+	  * After Validate Callback
 
 ## Goals of Learner
 * Allow capture state of the art best practices as Stages and Callbacks
@@ -38,3 +40,5 @@ A Learner is a utility for training ML models.  It combines model, training and 
 * Should Callbacks be synchronous?  Should multiple callbacks be allowed to run in parallel
 * How to represent State
 * How to implement access/modify control of State?
+
+[1]:	https://github.com/FluxML/ML-Coordination-Tracker/wiki
